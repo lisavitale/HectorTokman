@@ -465,69 +465,7 @@ dialog.modal::backdrop{
     color: #D4AF37;
 }
 
-/* Ventana de todos los talleres: mas ancha, alineada a la izquierda y con scroll si no entra */
-dialog.modal.modalAncho{
-    width: min(620px, calc(100vw - 32px));
-    overflow: hidden;
-}
-
-/* el scroll va en el contenido y la X queda fija en la esquina de la ventana */
-.modalAncho .modalContenido{
-    position: static;
-    max-height: 85vh;
-    overflow-y: auto;
-    text-align: left;
-}
-
-.modalAncho .modalContenido h3{
-    text-align: center;
-    margin-bottom: 25px;
-}
-
-.modalTaller{
-    padding: 18px 0;
-    border-top: 1px solid #2a2a2a;
-}
-
-.modalTaller h4{
-    font-family: "Outfit", sans-serif;
-    font-size: 2rem;
-    color: #D4AF37;
-    margin-bottom: 4px;
-}
-
-.modalAncho .modalSubtitulo{
-    text-align: center;
-    font-size: 1.6rem;
-    font-style: italic;
-    margin: -15px 0 25px;
-}
-
-.modalTaller .fecha{
-    font-size: 1.4rem;
-    margin-bottom: 10px;
-}
-
-/* Fecha y lugar destacados (talleres de gira: Colombia, Chile e INCAA): mas grande, en negrita y mas clara */
-.modalTaller .fecha.destacada{
-    font-family: "Montserrat", sans-serif;
-    font-size: 1.5rem;
-    font-weight: 600;
-    color: #E8E1D8 !important;
-}
-
-.modalTaller ul{
-    list-style: disc;
-    padding-left: 2rem;
-}
-
-.modalTaller li{
-    font-size: 1.5rem;
-    line-height: 1.5;
-    margin-bottom: 6px;
-}
-
-/* Boton debajo de las cards: se ve como link subrayado y abre la ventana de talleres */
+/* Link debajo de las cards: lleva a la pestaña Docencia de Mi trayectoria */
 .verTodos{
     margin-top: 40px;
     font-family: inherit;
@@ -705,8 +643,8 @@ body.paginaTrabajos header{
     margin-bottom: 30px;
 }
 
-/* Subtitulos que agrupan los guiones (Guiones propios, Por encargo, Co-guionista, Asesorias) */
-.subtituloGuion{
+/* Subtitulos que agrupan items dentro de una seccion (Guiones propios, Por encargo, Co-guionista, Asesorias) */
+.subtituloGrupo{
     font-family: "Outfit", sans-serif;
     font-size: 3.4rem;
     color: #D4AF37;
@@ -716,7 +654,7 @@ body.paginaTrabajos header{
 }
 
 /* La linea de tiempo se corta al final de cada grupo, antes del subtitulo siguiente */
-.boxWork:has(+ .subtituloGuion)::after{
+.boxWork:has(+ .subtituloGrupo)::after{
     display: none;
 }
 
@@ -1082,7 +1020,7 @@ body.paginaTrabajos header{
         font-size: 2.2rem;
     }
 
-    .subtituloGuion{
+    .subtituloGrupo{
         font-size: 2.6rem;
         margin-top: 40px;
     }
