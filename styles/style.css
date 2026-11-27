@@ -639,24 +639,25 @@ body.paginaTrabajos header{
     display: none;
 }
 
-/* Introduccion con imagen (ej: mural en Reconocimientos): sin puntito, imagen arriba y texto abajo */
+/* Introduccion con imagen (ej: mural en Reconocimientos): sin puntito, imagen centrada y texto abajo */
 .introConImagen{
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 30px;
+    gap: 15px;
+    text-align: center;
+    margin-bottom: 50px;
 }
 
 .introConImagen img{
     display: block;
-    width: 350px;
-    max-width: 45%;
+    width: 600px;
+    max-width: 100%;
     height: auto;
     border-radius: 10px;
-    flex-shrink: 0;
 }
 
 .introConImagen p{
-    flex: 1;
     margin-bottom: 0;
 }
 
@@ -1022,16 +1023,9 @@ body.paginaTrabajos header{
         gap: 15px;
     }
 
-    /* En celular el mural va arriba y el texto abajo, porque no entran uno al lado del otro */
-    .introConImagen{
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
-    }
-
+    /* En celular el mural ocupa todo el ancho */
     .introConImagen img{
         width: 100%;
-        max-width: none;
     }
 
     .boxWork > a,
